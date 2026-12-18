@@ -1,7 +1,9 @@
 """Generates Sections 6 and 7 of the final manuscript (shared-pheromone CA-MOACS) from the result files,
 so that every number in the text and tables comes from the released results. Output: part3_v2.md"""
 import json, numpy as np
-R = '/home/claude/results/camoacs-revised/results'
+from pathlib import Path
+_HERE = Path(__file__).resolve().parent
+R = str(_HERE.parent / 'results')
 S = json.load(open(f'{R}/revised_summary.json')); X = json.load(open(f'{R}/extra_summary.json'))
 A = json.load(open(f'{R}/ablation_summary.json')); G = json.load(open(f'{R}/tuning_grid.json'))
 R2 = json.load(open(f'{R}/round2_summary.json')); SH = json.load(open(f'{R}/site_shares_revised.json'))
@@ -194,4 +196,4 @@ for key, lab_ in [('200|None', 'Min carbon'), ('500|None', 'Min carbon'), ('1000
     t = T11[key]; st = f"optimal, {t['time']:.0f} s" if t['status'] == 0 else f"300 s limit, {100 * t['milp_gap_to_bound']:.1f}% from bound"
     P(f"| {key.split('|')[0]} | {lab_} | {t['milp']:.3f} | {st} | {t['ca_mean']:.3f} ({t['ca_best']:.3f}) | +{t['gap_mean']:.1f}% | +{t['gap_best']:.1f}% |")
 P('')
-exec(open('/home/claude/work/ms/gen_v2_b.py').read())
+exec(open(_HERE / 'gen_v2_b.py').read())

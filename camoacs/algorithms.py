@@ -153,7 +153,7 @@ def baseline_random(inst, seed):
 # ---------------------------------------------------------------- CA-MOACS
 
 def cals(inst, cm, sol, lam, rng, ls_frac=0.2, temporal=True):
-    """Carbon-aware local search (Sec. 4.6): relocate a sample of delay-tolerant tasks to the
+    """Carbon-aware local search (Sec. 4.3): relocate a sample of delay-tolerant tasks to the
     capacity-feasible option that minimises the weighted, per-task normalised contribution."""
     sol = sol.copy(); idx = np.arange(inst.N)
     Uf = np.zeros(inst.D * inst.H)

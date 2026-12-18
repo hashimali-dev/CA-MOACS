@@ -1,4 +1,4 @@
-"""Column-width versions (8.4 cm) of the paper's Figures 5-7 for the two-column IJIES layout.
+"""Figures 1-7 of the IJIES paper at column width (8.4 cm), written to figures_paper/.
 Reads the result files written by the experiment scripts; runs no optimisation.
 Paper Fig. 5 = site shares, Fig. 6 = forecast-error and load sensitivity, Fig. 7 = per-instance HV."""
 import json, os, sys
@@ -10,7 +10,7 @@ import pickle
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 R = Path(__file__).resolve().parent / 'results'
-OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent / 'figures_column'
+OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent / 'figures_paper'
 OUT.mkdir(parents=True, exist_ok=True)
 plt.rcParams.update({'font.family': 'DejaVu Serif', 'font.size': 8, 'axes.labelsize': 8, 'xtick.labelsize': 7, 'ytick.labelsize': 7,
                      'legend.fontsize': 7, 'axes.spines.top': False, 'axes.spines.right': False, 'savefig.bbox': 'tight'})
