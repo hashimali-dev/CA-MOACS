@@ -1,0 +1,49 @@
+E8 N=200 inst=11: CA-MOACS HV 1.139±0.005 IGD 0.027 knee -62.4%@1.67h min -76.8%@7.98h  NSGA-II HV 0.791±0.009 IGD 0.173 knee -51.1%@2.88h min -75.7%@8.72h  MOEA/D HV 0.767±0.024 IGD 0.172 knee -54.3%@3.11h min -75.7%@8.72h  NSGA-II+CALS HV 0.918±0.018 IGD 0.117 knee -55.5%@2.62h min -75.7%@8.72h  GST -75.7%@8.72h
+E8 N=200 inst=211: CA-MOACS HV 1.151±0.007 IGD 0.030 knee -61.8%@1.87h min -75.9%@5.71h  NSGA-II HV 0.814±0.010 IGD 0.180 knee -52.7%@3.90h min -71.2%@9.01h  MOEA/D HV 0.805±0.016 IGD 0.168 knee -55.4%@3.46h min -71.2%@9.01h  NSGA-II+CALS HV 0.953±0.021 IGD 0.106 knee -60.5%@3.61h min -71.3%@8.81h  GST -71.2%@9.01h
+E8 N=200 inst=212: CA-MOACS HV 1.150±0.003 IGD 0.035 knee -60.3%@1.72h min -75.0%@4.78h  NSGA-II HV 0.900±0.021 IGD 0.160 knee -58.0%@3.15h min -73.5%@8.55h  MOEA/D HV 0.841±0.036 IGD 0.173 knee -57.0%@2.53h min -73.5%@8.55h  NSGA-II+CALS HV 0.981±0.014 IGD 0.117 knee -60.9%@3.08h min -73.5%@8.55h  GST -73.5%@8.55h
+E8 N=200 inst=213: CA-MOACS HV 1.142±0.005 IGD 0.030 knee -60.3%@1.86h min -74.0%@6.25h  NSGA-II HV 0.797±0.011 IGD 0.185 knee -50.6%@2.96h min -71.9%@8.12h  MOEA/D HV 0.766±0.037 IGD 0.184 knee -51.9%@2.76h min -71.9%@8.12h  NSGA-II+CALS HV 0.938±0.029 IGD 0.115 knee -56.7%@2.53h min -71.9%@8.12h  GST -71.9%@8.12h
+E8 N=200 inst=214: CA-MOACS HV 1.139±0.006 IGD 0.033 knee -60.6%@1.87h min -75.9%@5.45h  NSGA-II HV 0.772±0.006 IGD 0.181 knee -56.4%@4.00h min -72.8%@8.31h  MOEA/D HV 0.727±0.046 IGD 0.187 knee -55.1%@3.64h min -72.8%@8.31h  NSGA-II+CALS HV 0.921±0.005 IGD 0.105 knee -59.3%@2.90h min -72.8%@8.30h  GST -72.8%@8.31h
+E8 N=200 inst=215: CA-MOACS HV 1.140±0.004 IGD 0.034 knee -60.0%@1.72h min -75.7%@6.04h  NSGA-II HV 0.798±0.006 IGD 0.179 knee -53.6%@2.95h min -71.4%@7.75h  MOEA/D HV 0.766±0.045 IGD 0.178 knee -55.3%@2.77h min -71.4%@7.75h  NSGA-II+CALS HV 0.910±0.019 IGD 0.118 knee -57.9%@2.42h min -71.4%@7.75h  GST -71.4%@7.75h
+E8 N=500 inst=22: CA-MOACS HV 1.158±0.004 IGD 0.027 knee -65.1%@2.05h min -75.0%@4.78h  NSGA-II HV 0.800±0.009 IGD 0.191 knee -58.3%@4.58h min -70.6%@8.61h  MOEA/D HV 0.703±0.021 IGD 0.214 knee -52.3%@2.15h min -70.6%@8.61h  NSGA-II+CALS HV 0.941±0.015 IGD 0.116 knee -62.2%@3.26h min -70.6%@8.55h  GST -70.6%@8.61h
+E8 N=500 inst=521: CA-MOACS HV 1.174±0.005 IGD 0.026 knee -68.0%@1.86h min -76.9%@5.89h  NSGA-II HV 0.821±0.017 IGD 0.201 knee -61.3%@4.31h min -73.1%@7.89h  MOEA/D HV 0.736±0.035 IGD 0.226 knee -55.4%@2.44h min -73.1%@7.89h  NSGA-II+CALS HV 0.987±0.014 IGD 0.112 knee -62.8%@2.60h min -73.2%@7.85h  GST -73.1%@7.89h
+E8 N=500 inst=522: CA-MOACS HV 1.165±0.003 IGD 0.029 knee -62.4%@1.60h min -75.1%@6.17h  NSGA-II HV 0.768±0.006 IGD 0.204 knee -49.6%@3.22h min -70.6%@8.30h  MOEA/D HV 0.688±0.029 IGD 0.213 knee -49.1%@2.42h min -70.6%@8.30h  NSGA-II+CALS HV 0.937±0.024 IGD 0.112 knee -55.3%@2.30h min -70.6%@8.24h  GST -70.6%@8.30h
+E8 N=500 inst=523: CA-MOACS HV 1.175±0.006 IGD 0.023 knee -61.6%@1.59h min -74.6%@5.27h  NSGA-II HV 0.838±0.005 IGD 0.179 knee -53.8%@3.02h min -72.4%@8.43h  MOEA/D HV 0.744±0.035 IGD 0.198 knee -51.9%@2.01h min -72.4%@8.43h  NSGA-II+CALS HV 0.974±0.020 IGD 0.108 knee -56.8%@2.06h min -72.4%@8.43h  GST -72.4%@8.43h
+E8 N=500 inst=524: CA-MOACS HV 1.153±0.004 IGD 0.027 knee -64.1%@1.96h min -74.5%@7.33h  NSGA-II HV 0.838±0.017 IGD 0.172 knee -59.1%@4.62h min -74.2%@8.01h  MOEA/D HV 0.709±0.013 IGD 0.206 knee -51.5%@2.86h min -74.2%@8.01h  NSGA-II+CALS HV 0.984±0.007 IGD 0.100 knee -60.4%@3.04h min -74.2%@8.01h  GST -74.2%@8.01h
+E8 N=500 inst=525: CA-MOACS HV 1.176±0.006 IGD 0.026 knee -64.6%@1.81h min -73.9%@6.16h  NSGA-II HV 0.744±0.012 IGD 0.241 knee -52.3%@4.74h min -69.2%@8.79h  MOEA/D HV 0.672±0.021 IGD 0.247 knee -48.0%@2.47h min -69.2%@8.79h  NSGA-II+CALS HV 0.958±0.023 IGD 0.124 knee -58.5%@3.20h min -69.3%@8.34h  GST -69.2%@8.79h
+E8 N=1000 inst=33: CA-MOACS HV 1.152±0.006 IGD 0.034 knee -63.3%@1.92h min -74.7%@7.51h  NSGA-II HV 0.779±0.005 IGD 0.209 knee -50.7%@3.33h min -72.8%@8.65h  MOEA/D HV 0.599±0.014 IGD 0.274 knee -42.9%@1.52h min -72.8%@8.65h  NSGA-II+CALS HV 0.968±0.008 IGD 0.116 knee -58.1%@2.33h min -72.8%@8.61h  GST -72.8%@8.65h
+E8 N=1000 inst=1031: CA-MOACS HV 1.167±0.003 IGD 0.027 knee -66.3%@1.56h min -76.1%@7.49h  NSGA-II HV 0.796±0.009 IGD 0.194 knee -51.4%@2.98h min -74.1%@8.52h  MOEA/D HV 0.633±0.017 IGD 0.236 knee -44.9%@1.37h min -74.1%@8.52h  NSGA-II+CALS HV 0.987±0.021 IGD 0.097 knee -57.2%@1.81h min -74.1%@8.52h  GST -74.1%@8.52h
+E8 N=1000 inst=1032: CA-MOACS HV 1.145±0.008 IGD 0.026 knee -59.9%@1.49h min -74.2%@7.70h  NSGA-II HV 0.759±0.011 IGD 0.205 knee -50.5%@3.22h min -72.6%@8.28h  MOEA/D HV 0.568±0.016 IGD 0.254 knee -41.8%@1.43h min -72.6%@8.28h  NSGA-II+CALS HV 0.949±0.014 IGD 0.103 knee -56.1%@2.04h min -72.6%@8.23h  GST -72.6%@8.28h
+E8 N=1000 inst=1033: CA-MOACS HV 1.173±0.004 IGD 0.027 knee -63.0%@1.58h min -75.3%@7.04h  NSGA-II HV 0.768±0.007 IGD 0.225 knee -49.8%@3.47h min -72.3%@8.63h  MOEA/D HV 0.618±0.022 IGD 0.266 knee -41.4%@1.62h min -72.3%@8.63h  NSGA-II+CALS HV 0.972±0.028 IGD 0.108 knee -56.4%@1.67h min -72.4%@8.62h  GST -72.3%@8.63h
+E8 N=1000 inst=1034: CA-MOACS HV 1.160±0.004 IGD 0.022 knee -58.9%@1.64h min -75.2%@7.10h  NSGA-II HV 0.787±0.009 IGD 0.210 knee -49.3%@3.21h min -72.2%@8.79h  MOEA/D HV 0.609±0.020 IGD 0.272 knee -40.9%@1.31h min -72.2%@8.79h  NSGA-II+CALS HV 0.979±0.018 IGD 0.103 knee -56.4%@2.11h min -72.2%@8.76h  GST -72.2%@8.79h
+E8 N=1000 inst=1035: CA-MOACS HV 1.168±0.003 IGD 0.026 knee -61.9%@1.59h min -75.6%@6.59h  NSGA-II HV 0.789±0.006 IGD 0.202 knee -50.7%@3.23h min -72.8%@8.42h  MOEA/D HV 0.627±0.013 IGD 0.250 knee -44.7%@1.67h min -72.8%@8.42h  NSGA-II+CALS HV 0.978±0.011 IGD 0.103 knee -57.5%@2.07h min -72.8%@8.42h  GST -72.8%@8.42h
+E8 instance-level CA-MOACS vs NSGA-II: wins 18/18, Wilcoxon signed-rank p=7.63e-06, mean HV ratio 1.453
+E8 instance-level CA-MOACS vs MOEA/D: wins 18/18, Wilcoxon signed-rank p=7.63e-06, mean HV ratio 1.676
+E8 instance-level CA-MOACS vs NSGA-II+CALS: wins 18/18, Wilcoxon signed-rank p=7.63e-06, mean HV ratio 1.209
+E8 per-instance rank-sum tests: max Holm-adjusted p = 4.29e-01, min A12 = 1.000, n tests = 54
+E8 N=200 CA-MOACS      mean over 6 instances: HV 1.144 (range 1.139-1.151); knee red 60.9% at 1.79 h; min-carbon red 75.5% at 6.03 h; rt 7.1s
+E8 N=200 NSGA-II       mean over 6 instances: HV 0.812 (range 0.772-0.900); knee red 53.7% at 3.31 h; min-carbon red 72.8% at 8.41 h; rt 1.4s
+E8 N=200 MOEA/D        mean over 6 instances: HV 0.779 (range 0.727-0.841); knee red 54.8% at 3.04 h; min-carbon red 72.8% at 8.41 h; rt 2.7s
+E8 N=200 NSGA-II+CALS  mean over 6 instances: HV 0.937 (range 0.910-0.981); knee red 58.5% at 2.86 h; min-carbon red 72.8% at 8.37 h; rt 1.5s
+E8 N=200 Greedy-Carbon-ST red 72.8% (range 71.2-75.7)
+E8 N=500 CA-MOACS      mean over 6 instances: HV 1.167 (range 1.153-1.176); knee red 64.3% at 1.81 h; min-carbon red 75.0% at 5.93 h; rt 20.5s
+E8 N=500 NSGA-II       mean over 6 instances: HV 0.801 (range 0.744-0.838); knee red 55.7% at 4.08 h; min-carbon red 71.7% at 8.34 h; rt 3.4s
+E8 N=500 MOEA/D        mean over 6 instances: HV 0.709 (range 0.672-0.744); knee red 51.4% at 2.39 h; min-carbon red 71.7% at 8.34 h; rt 4.6s
+E8 N=500 NSGA-II+CALS  mean over 6 instances: HV 0.963 (range 0.937-0.987); knee red 59.4% at 2.74 h; min-carbon red 71.7% at 8.24 h; rt 3.5s
+E8 N=500 Greedy-Carbon-ST red 71.7% (range 69.2-74.2)
+E8 N=1000 CA-MOACS      mean over 6 instances: HV 1.161 (range 1.145-1.173); knee red 62.2% at 1.63 h; min-carbon red 75.2% at 7.24 h; rt 39.6s
+E8 N=1000 NSGA-II       mean over 6 instances: HV 0.779 (range 0.759-0.796); knee red 50.4% at 3.24 h; min-carbon red 72.8% at 8.55 h; rt 5.9s
+E8 N=1000 MOEA/D        mean over 6 instances: HV 0.609 (range 0.568-0.633); knee red 42.8% at 1.49 h; min-carbon red 72.8% at 8.55 h; rt 7.2s
+E8 N=1000 NSGA-II+CALS  mean over 6 instances: HV 0.972 (range 0.949-0.987); knee red 56.9% at 2.01 h; min-carbon red 72.8% at 8.53 h; rt 6.4s
+E8 N=1000 Greedy-Carbon-ST red 72.8% (range 72.2-74.1)
+E9 N=500 CA-MOACS      evals   1500 rt 21.5s HV 1.158±0.004 p=None A12=None
+E9 N=500 MOEA/D        evals   9000 rt 36.5s HV 0.932±0.022 p=0.007936507936507936 A12=1.0
+E9 N=500 NSGA-II       evals   9000 rt 22.3s HV 0.862±0.012 p=0.007936507936507936 A12=1.0
+E9 N=500 NSGA-II       evals  13500 rt 34.2s HV 0.860±0.011 p=0.007936507936507936 A12=1.0
+E9 N=500 NSGA-II+CALS  evals   9000 rt 21.0s HV 1.003±0.028 p=0.007936507936507936 A12=1.0
+E9 N=1000 CA-MOACS      evals   1500 rt 41.6s HV 1.153±0.006 p=None A12=None
+E9 N=1000 MOEA/D        evals   9000 rt 62.4s HV 0.827±0.027 p=0.007936507936507936 A12=1.0
+E9 N=1000 NSGA-II       evals   9000 rt 36.7s HV 0.813±0.011 p=0.007936507936507936 A12=1.0
+E9 N=1000 NSGA-II       evals  13500 rt 53.0s HV 0.811±0.021 p=0.007936507936507936 A12=1.0
+E9 N=1000 NSGA-II+CALS  evals   9000 rt 36.2s HV 1.015±0.025 p=0.007936507936507936 A12=1.0
+E10 budget 1500: min carbon 5.438±0.071 (gap 13.6%), <=1h 9.334±0.125 (gap 37.7%), n=5
+E10 budget 6000: min carbon 5.306±0.077 (gap 10.9%), <=1h 9.366±0.158 (gap 38.2%), n=5

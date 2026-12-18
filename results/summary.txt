@@ -1,0 +1,36 @@
+
+=== N=200 ===
+CA-MOACS        HV 1.1902±0.0044   IGD 0.0345±0.0023   SP 0.0263 |PF| 50.0  rt 5.6s  knee C/$/h 9.3/1.7/1.17  minC 5.2±0.0/1.6/7.83  C@d<=.05 nan (20 nan) C@d<=1 9.1
+NSGA-II         HV 0.9082±0.0138 +  IGD 0.1701±0.0086 +  SP 0.0649 |PF| 49.5  rt 1.0s  knee C/$/h 12.1/2.5/2.33  minC 5.5±0.0/1.6/8.72  C@d<=.05 nan (20 nan) C@d<=1 14.4
+MOEA/D          HV 0.8680±0.0227 +  IGD 0.1725±0.0153 +  SP 0.0728 |PF| 81.5  rt 2.0s  knee C/$/h 11.3/2.3/2.81  minC 5.5±0.0/1.6/8.72  C@d<=.05 nan (20 nan) C@d<=1 14.6
+CA-MOACS-noLS   HV 1.1769±0.0047 +  IGD 0.0506±0.0030 +  SP 0.0228 |PF| 49.9  rt 6.5s  knee C/$/h 9.8/1.8/0.73  minC 5.3±0.0/1.6/7.38  C@d<=.05 nan (10 nan) C@d<=1 9.1
+CA-MOACS-S      HV 0.5948±0.0023 +  IGD 0.3278±0.0034 +  SP 0.0088 |PF| 48.9  rt 5.8s  knee C/$/h 15.4/2.9/0.09  minC 14.4±0.1/3.2/0.08  C@d<=.05 nan (10 nan) C@d<=1 14.4
+WS-ACS          HV 1.1327±0.0050 +  IGD 0.0681±0.0023 +  SP 0.0910 |PF| 49.7  rt 5.5s  knee C/$/h 8.6/1.6/1.29  minC 5.5±0.0/1.6/8.72  C@d<=.05 nan (10 nan) C@d<=1 10.7
+FCFS-Nearest    C/$/h 22.5/4.5/0.08  HV 0.1744 rt 2ms
+Greedy-Carbon-S C/$/h 15.1/3.4/0.08  HV 0.4801 rt 2ms
+Greedy-Carbon-ST C/$/h 5.5/1.6/8.72  HV 0.1191 rt 2ms
+Random          C/$/h 25.5/4.9/5.77  HV 0.0402 rt 2ms
+
+=== N=500 ===
+CA-MOACS        HV 1.1921±0.0052   IGD 0.0387±0.0027   SP 0.0259 |PF| 49.1  rt 15.6s  knee C/$/h 22.8/4.4/1.56  minC 14.9±0.1/4.3/4.72  C@d<=.05 nan (20 nan) C@d<=1 25.4
+NSGA-II         HV 0.8548±0.0105 +  IGD 0.1857±0.0076 +  SP 0.0257 |PF| 48.3  rt 2.3s  knee C/$/h 31.8/6.5/2.19  minC 17.3±0.0/4.3/8.61  C@d<=.05 nan (20 nan) C@d<=1 36.6
+MOEA/D          HV 0.7796±0.0165 +  IGD 0.2010±0.0117 +  SP 0.0509 |PF| 71.1  rt 3.1s  knee C/$/h 31.6/6.4/2.34  minC 17.3±0.0/4.3/8.61  C@d<=.05 nan (20 nan) C@d<=1 37.4
+CA-MOACS-noLS   HV 1.1620±0.0025 +  IGD 0.0653±0.0027 +  SP 0.0252 |PF| 47.0  rt 17.9s  knee C/$/h 26.3/4.7/0.77  minC 14.9±0.1/4.3/4.74  C@d<=.05 nan (10 nan) C@d<=1 25.1
+CA-MOACS-S      HV 0.5136±0.0029 +  IGD 0.3509±0.0022 +  SP 0.0053 |PF| 48.1  rt 14.2s  knee C/$/h 39.3/7.7/0.10  minC 38.5±0.1/8.2/0.10  C@d<=.05 nan (10 nan) C@d<=1 38.5
+WS-ACS          HV 1.1135±0.0036 +  IGD 0.0649±0.0019 +  SP 0.0602 |PF| 49.0  rt 14.3s  knee C/$/h 22.4/4.4/1.29  minC 17.3±0.0/4.3/8.61  C@d<=.05 nan (10 nan) C@d<=1 25.9
+FCFS-Nearest    C/$/h 59.0/11.6/0.10  HV 0.1102 rt 4ms
+Greedy-Carbon-S C/$/h 38.7/8.4/0.10  HV 0.4501 rt 5ms
+Greedy-Carbon-ST C/$/h 17.3/4.3/8.61  HV 0.1030 rt 4ms
+Random          C/$/h 64.5/12.6/5.29  HV 0.0255 rt 5ms
+
+=== N=1000 ===
+CA-MOACS        HV 1.1757±0.0044   IGD 0.0458±0.0031   SP 0.0578 |PF| 49.2  rt 32.7s  knee C/$/h 43.5/8.6/1.59  minC 28.6±0.3/8.0/7.41  C@d<=.05 nan (20 nan) C@d<=1 48.6
+NSGA-II         HV 0.8143±0.0090 +  IGD 0.2118±0.0073 +  SP 0.0848 |PF| 49.6  rt 4.5s  knee C/$/h 61.3/13.5/2.72  minC 30.5±0.0/8.0/8.65  C@d<=.05 nan (20 nan) C@d<=1 70.5
+MOEA/D          HV 0.6647±0.0124 +  IGD 0.2560±0.0111 +  SP 0.0932 |PF| 66.7  rt 4.8s  knee C/$/h 66.6/14.8/2.14  minC 30.5±0.0/8.0/8.65  C@d<=.05 nan (20 nan) C@d<=1 70.3
+CA-MOACS-noLS   HV 1.1325±0.0027 +  IGD 0.0751±0.0019 +  SP 0.0336 |PF| 48.9  rt 36.6s  knee C/$/h 52.2/9.5/0.69  minC 29.0±0.2/8.7/5.41  C@d<=.05 nan (10 nan) C@d<=1 49.0
+CA-MOACS-S      HV 0.5199±0.0004 +  IGD 0.3477±0.0024 +  SP 0.0124 |PF| 48.9  rt 30.7s  knee C/$/h 78.4/14.8/0.08  minC 72.0±0.1/17.3/0.08  C@d<=.05 nan (10 nan) C@d<=1 72.0
+WS-ACS          HV 1.0928±0.0028 +  IGD 0.0832±0.0012 +  SP 0.1059 |PF| 49.4  rt 30.4s  knee C/$/h 45.7/8.8/1.21  minC 30.5±0.0/8.0/8.65  C@d<=.05 nan (10 nan) C@d<=1 50.6
+FCFS-Nearest    C/$/h 112.1/23.0/0.08  HV 0.0885 rt 14ms
+Greedy-Carbon-S C/$/h 72.2/17.4/0.08  HV 0.4021 rt 9ms
+Greedy-Carbon-ST C/$/h 30.5/8.0/8.65  HV 0.1068 rt 8ms
+Random          C/$/h 124.8/24.7/5.09  HV 0.0180 rt 10ms

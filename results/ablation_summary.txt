@@ -1,0 +1,32 @@
+
+Main N=200 (normaliser unchanged by new runs: False); FCFS 22.5 kg
+  CA-MOACS         n=20 HV 1.201±0.003 IGD 0.035±0.002 knee 8.1 kg (-64.2%) @ 1.56 h  min 5.0 kg (-77.7%) @ 7.20 h  <=1h 9.2 kg  rt 4.6s
+  CA-MOACS-noLS    n=10 HV 1.200±0.003 IGD 0.037±0.002 knee 7.9 kg (-64.9%) @ 1.57 h  min 5.0 kg (-77.6%) @ 7.16 h  <=1h 8.9 kg  rt 5.5s  p_hv=7.7e-01 A12=0.535  p_igd=4.5e-02 A12=0.730
+  CA-MOACS-noPher  n=10 HV 1.183±0.004 IGD 0.052±0.003 knee 9.0 kg (-59.9%) @ 1.27 h  min 5.3 kg (-76.6%) @ 8.54 h  <=1h 8.6 kg  rt 4.8s  p_hv=1.2e-05 A12=1.000  p_igd=1.2e-05 A12=1.000
+
+Main N=500 (normaliser unchanged by new runs: False); FCFS 59.0 kg
+  CA-MOACS         n=20 HV 1.197±0.003 IGD 0.038±0.002 knee 20.5 kg (-65.2%) @ 1.79 h  min 14.7 kg (-75.0%) @ 5.50 h  <=1h 26.5 kg  rt 16.8s
+  CA-MOACS-noLS    n=10 HV 1.192±0.003 IGD 0.042±0.002 knee 19.4 kg (-67.0%) @ 2.09 h  min 14.7 kg (-75.0%) @ 4.96 h  <=1h 26.7 kg  rt 18.6s  p_hv=5.5e-04 A12=0.895  p_igd=2.0e-04 A12=0.925
+  CA-MOACS-noPher  n=10 HV 1.181±0.003 IGD 0.049±0.001 knee 21.7 kg (-63.2%) @ 1.65 h  min 14.7 kg (-75.2%) @ 4.96 h  <=1h 25.2 kg  rt 12.2s  p_hv=1.2e-05 A12=1.000  p_igd=1.2e-05 A12=1.000
+
+Main N=1000 (normaliser unchanged by new runs: False); FCFS 112.1 kg
+  CA-MOACS         n=20 HV 1.173±0.002 IGD 0.039±0.002 knee 43.8 kg (-60.9%) @ 1.53 h  min 27.0 kg (-75.9%) @ 6.79 h  <=1h 50.0 kg  rt 29.2s
+  CA-MOACS-noLS    n=10 HV 1.168±0.002 IGD 0.043±0.002 knee 41.8 kg (-62.7%) @ 1.82 h  min 27.2 kg (-75.7%) @ 6.73 h  <=1h 52.0 kg  rt 28.6s  p_hv=4.7e-05 A12=0.965  p_igd=5.5e-04 A12=0.895
+  CA-MOACS-noPher  n=10 HV 1.156±0.002 IGD 0.058±0.003 knee 41.5 kg (-63.0%) @ 1.81 h  min 29.3 kg (-73.8%) @ 5.48 h  <=1h 48.6 kg  rt 30.9s  p_hv=1.2e-05 A12=1.000  p_igd=1.2e-05 A12=1.000
+
+E8 (18 instances; normalisers changed by adding noPher: 18/18): CA-MOACS beats noPher on 17/18, signed-rank p=8.39e-04, mean HV ratio 1.015, per-instance A12 min 0.00, A12=1 on 16/18
+  N=200 CA-MOACS         HV 1.155 (range 1.142-1.162) knee -63.4% @ 1.77 h  min -75.9% @ 6.19 h  rt 5.0s
+  N=200 CA-MOACS-noPher  HV 1.144 (range 1.131-1.165) knee -58.9% @ 1.27 h  min -75.6% @ 5.75 h  rt 5.0s
+  N=200 NSGA-II+CALS     HV 0.939 (range 0.911-0.972) knee -58.5% @ 2.86 h  min -72.8% @ 8.37 h  rt 1.5s
+  N=200 NSGA-II          HV 0.817 (range 0.794-0.887) knee -53.7% @ 3.31 h  min -72.8% @ 8.41 h  rt 1.4s
+  N=200 MOEA/D           HV 0.785 (range 0.752-0.825) knee -54.8% @ 3.04 h  min -72.8% @ 8.41 h  rt 2.7s
+  N=500 CA-MOACS         HV 1.164 (range 1.147-1.176) knee -64.4% @ 1.70 h  min -75.3% @ 6.72 h  rt 12.6s
+  N=500 CA-MOACS-noPher  HV 1.148 (range 1.129-1.166) knee -62.6% @ 1.61 h  min -74.7% @ 5.65 h  rt 12.3s
+  N=500 NSGA-II+CALS     HV 0.953 (range 0.913-0.985) knee -59.4% @ 2.74 h  min -71.7% @ 8.24 h  rt 3.5s
+  N=500 NSGA-II          HV 0.794 (range 0.741-0.829) knee -55.7% @ 4.08 h  min -71.7% @ 8.34 h  rt 3.4s
+  N=500 MOEA/D           HV 0.703 (range 0.660-0.736) knee -51.4% @ 2.39 h  min -71.7% @ 8.34 h  rt 4.6s
+  N=1000 CA-MOACS         HV 1.156 (range 1.138-1.174) knee -63.1% @ 1.55 h  min -76.0% @ 7.01 h  rt 32.3s
+  N=1000 CA-MOACS-noPher  HV 1.132 (range 1.117-1.156) knee -60.6% @ 1.41 h  min -74.4% @ 5.23 h  rt 32.7s
+  N=1000 NSGA-II+CALS     HV 0.953 (range 0.940-0.972) knee -56.9% @ 2.01 h  min -72.8% @ 8.53 h  rt 6.4s
+  N=1000 NSGA-II          HV 0.764 (range 0.754-0.786) knee -50.4% @ 3.24 h  min -72.8% @ 8.55 h  rt 5.9s
+  N=1000 MOEA/D           HV 0.597 (range 0.578-0.628) knee -42.8% @ 1.49 h  min -72.8% @ 8.55 h  rt 7.2s

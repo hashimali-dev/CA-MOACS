@@ -1,0 +1,107 @@
+E12 main instances (normaliser = all E1 runs and heuristics + MOACO runs)
+
+N=200  FCFS 22.5 kg
+  CA-MOACS       n=20 HV 1.199±0.003 IGD 0.036±0.002 knee 64.2% @1.56h min 77.7% @7.20h <=1h 9.2kg rt 4.6s
+  CA-MOACS-noLS  n=10 HV 1.199±0.003 IGD 0.037±0.002 knee 64.9% @1.57h min 77.6% @7.16h <=1h 8.9kg rt 5.5s
+  WS-ACS         n=10 HV 1.128±0.003 IGD 0.092±0.002 knee 64.4% @1.60h min 75.7% @8.72h <=1h 9.8kg rt 4.8s
+  NSGA-II        n=20 HV 0.903±0.014 IGD 0.178±0.009 knee 52.1% @3.46h min 75.7% @8.72h <=1h 14.4kg rt 1.0s
+  MOEA/D         n=20 HV 0.864±0.023 IGD 0.192±0.015 knee 51.9% @3.22h min 75.7% @8.72h <=1h 14.6kg rt 2.0s
+  P-ACO          n=20 HV 1.059±0.011 IGD 0.092±0.007 knee 60.3% @2.70h min 75.8% @8.29h <=1h 13.3kg rt 7.6s  vs CA-MOACS-noLS: hv p=1.2e-05 holm=7.2e-05 A12=1.000  igd p=1.2e-05 holm=7.2e-05 A12=1.000
+  P-ACO+CALS     n=20 HV 1.141±0.008 IGD 0.053±0.005 knee 59.9% @1.49h min 76.1% @7.82h <=1h 10.3kg rt 6.5s  vs CA-MOACS: hv p=6.8e-08 holm=1.2e-06 A12=1.000  igd p=6.8e-08 holm=1.2e-06 A12=1.000
+  CA-MOACS-MP    n=20 HV 1.180±0.004 IGD 0.046±0.002 knee 60.9% @1.64h min 76.9% @7.83h <=1h 9.1kg rt 5.6s  vs CA-MOACS: hv p=6.8e-08 holm=1.2e-06 A12=1.000  igd p=7.9e-08 holm=1.2e-06 A12=0.998
+
+N=500  FCFS 59.0 kg
+  CA-MOACS       n=20 HV 1.198±0.003 IGD 0.041±0.002 knee 65.2% @1.79h min 75.0% @5.50h <=1h 26.5kg rt 16.8s
+  CA-MOACS-noLS  n=10 HV 1.193±0.003 IGD 0.045±0.002 knee 67.0% @2.09h min 75.0% @4.96h <=1h 26.7kg rt 18.6s
+  WS-ACS         n=10 HV 1.095±0.006 IGD 0.089±0.004 knee 65.7% @2.08h min 70.6% @8.61h <=1h 26.7kg rt 15.3s
+  NSGA-II        n=20 HV 0.848±0.011 IGD 0.191±0.008 knee 55.6% @5.00h min 70.6% @8.61h <=1h 36.6kg rt 2.3s
+  MOEA/D         n=20 HV 0.773±0.017 IGD 0.214±0.012 knee 49.6% @3.09h min 70.6% @8.61h <=1h 37.5kg rt 3.1s
+  P-ACO          n=20 HV 1.034±0.013 IGD 0.097±0.008 knee 62.3% @3.35h min 73.0% @6.81h <=1h 33.6kg rt 19.3s  vs CA-MOACS-noLS: hv p=1.2e-05 holm=7.2e-05 A12=1.000  igd p=1.2e-05 holm=7.2e-05 A12=1.000
+  P-ACO+CALS     n=20 HV 1.158±0.010 IGD 0.052±0.003 knee 67.0% @2.32h min 73.7% @5.36h <=1h 26.3kg rt 17.7s  vs CA-MOACS: hv p=6.8e-08 holm=1.2e-06 A12=1.000  igd p=6.8e-08 holm=1.2e-06 A12=1.000
+  CA-MOACS-MP    n=20 HV 1.182±0.005 IGD 0.050±0.002 knee 66.5% @2.13h min 74.8% @4.71h <=1h 25.4kg rt 15.6s  vs CA-MOACS: hv p=6.8e-08 holm=1.2e-06 A12=1.000  igd p=6.8e-08 holm=1.2e-06 A12=1.000
+
+N=1000  FCFS 112.1 kg
+  CA-MOACS       n=20 HV 1.172±0.002 IGD 0.041±0.003 knee 60.9% @1.53h min 75.9% @6.79h <=1h 50.0kg rt 29.2s
+  CA-MOACS-noLS  n=10 HV 1.167±0.002 IGD 0.045±0.002 knee 62.7% @1.82h min 75.7% @6.73h <=1h 52.0kg rt 28.6s
+  WS-ACS         n=10 HV 1.067±0.005 IGD 0.100±0.001 knee 62.2% @1.74h min 72.8% @8.65h <=1h 51.3kg rt 29.3s
+  NSGA-II        n=20 HV 0.799±0.009 IGD 0.219±0.007 knee 48.0% @3.39h min 72.8% @8.65h <=1h 70.5kg rt 4.5s
+  MOEA/D         n=20 HV 0.652±0.012 IGD 0.261±0.012 knee 40.9% @2.37h min 72.8% @8.65h <=1h 70.3kg rt 4.8s
+  P-ACO          n=20 HV 0.997±0.009 IGD 0.107±0.005 knee 55.4% @2.60h min 73.8% @7.11h <=1h 64.3kg rt 32.1s  vs CA-MOACS-noLS: hv p=1.2e-05 holm=7.2e-05 A12=1.000  igd p=1.2e-05 holm=7.2e-05 A12=1.000
+  P-ACO+CALS     n=20 HV 1.135±0.008 IGD 0.058±0.006 knee 61.1% @1.63h min 74.4% @6.53h <=1h 51.5kg rt 27.1s  vs CA-MOACS: hv p=6.8e-08 holm=1.2e-06 A12=1.000  igd p=6.8e-08 holm=1.2e-06 A12=1.000
+  CA-MOACS-MP    n=20 HV 1.153±0.004 IGD 0.056±0.003 knee 62.4% @1.67h min 74.5% @7.41h <=1h 48.7kg rt 32.7s  vs CA-MOACS: hv p=6.8e-08 holm=1.2e-06 A12=1.000  igd p=6.8e-08 holm=1.2e-06 A12=1.000
+
+E12 18 instances (5 runs; per-instance normaliser over all runs and heuristics)
+  CA-MOACS-noLS vs P-ACO: CA-MOACS-noLS higher mean HV on 18/18, mean ratio 1.178, signed-rank p=7.63e-06, Holm 6.10e-05  per-instance A12 min 1.00, A12=1 on 18/18
+  CA-MOACS vs P-ACO+CALS: CA-MOACS higher mean HV on 18/18, mean ratio 1.047, signed-rank p=7.63e-06, Holm 6.10e-05  per-instance A12 min 0.96, A12=1 on 17/18
+  CA-MOACS vs CA-MOACS-MP: CA-MOACS higher mean HV on 17/18, mean ratio 1.012, signed-rank p=1.07e-04, Holm 2.29e-04  per-instance A12 min 0.24, A12=1 on 15/18
+  CA-MOACS vs CA-MOACS-noLS: CA-MOACS higher mean HV on 16/18, mean ratio 1.004, signed-rank p=7.63e-05, Holm 2.29e-04
+  CA-MOACS vs CA-MOACS-noPher: CA-MOACS higher mean HV on 17/18, mean ratio 1.015, signed-rank p=5.34e-04, Holm 5.34e-04
+  CA-MOACS vs NSGA-II+CALS: CA-MOACS higher mean HV on 18/18, mean ratio 1.217, signed-rank p=7.63e-06, Holm 6.10e-05
+  CA-MOACS vs NSGA-II: CA-MOACS higher mean HV on 18/18, mean ratio 1.455, signed-rank p=7.63e-06, Holm 6.10e-05
+  CA-MOACS vs MOEA/D: CA-MOACS higher mean HV on 18/18, mean ratio 1.669, signed-rank p=7.63e-06, Holm 6.10e-05
+  CA-MOACS        mean HV over instances 1.160; knee saving 63.7%
+  CA-MOACS-noLS   mean HV over instances 1.156; knee saving 64.7%
+  CA-MOACS-noPher mean HV over instances 1.143; knee saving 60.7%
+  NSGA-II+CALS    mean HV over instances 0.954; knee saving 58.3%
+  NSGA-II         mean HV over instances 0.799; knee saving 53.3%
+  MOEA/D          mean HV over instances 0.704; knee saving 49.7%
+  P-ACO           mean HV over instances 0.982; knee saving 60.5%
+  P-ACO+CALS      mean HV over instances 1.108; knee saving 61.3%
+  CA-MOACS-MP     mean HV over instances 1.146; knee saving 62.5%
+
+E13 two-day arrivals (2N tasks, day-1 capacities; 10 runs). Savings vs FCFS-Nearest: day-1 cohort / all tasks
+N=200+200: FCFS day-1 23.8 kg @0.09h, all 46.8 kg @0.07h
+  Greedy-Carbon-ST day-1 65.5% @8.76h  all 66.3% @8.82h
+  Greedy-Carbon-S  day-1 29.1% @0.09h  all 33.6% @0.06h
+  CA-MOACS  knee day-1 56.1% @1.12h  all 58.8% @1.41h
+  CA-MOACS  min  day-1 69.8% @2.98h  all 70.5% @4.31h
+  CA-MOACS  HV 1.154±0.007 rt 9.2s
+  WS-ACS    knee day-1 59.8% @1.53h  all 61.9% @2.29h
+  WS-ACS    min  day-1 65.5% @8.76h  all 66.3% @8.82h
+  WS-ACS    HV 1.054±0.003 rt 9.1s  p=1.8e-04 A12=1.00
+  NSGA-II   knee day-1 51.6% @4.70h  all 53.2% @5.10h
+  NSGA-II   min  day-1 65.5% @8.76h  all 66.3% @8.82h
+  NSGA-II   HV 0.717±0.007 rt 2.3s  p=1.8e-04 A12=1.00
+  MOEA/D    knee day-1 47.5% @2.79h  all 46.3% @3.22h
+  MOEA/D    min  day-1 65.5% @8.76h  all 66.3% @8.82h
+  MOEA/D    HV 0.626±0.041 rt 3.3s  p=1.8e-04 A12=1.00
+N=500+500: FCFS day-1 65.4 kg @0.15h, all 127.6 kg @0.13h
+  Greedy-Carbon-ST day-1 71.1% @8.13h  all 63.3% @8.70h
+  Greedy-Carbon-S  day-1 36.4% @0.13h  all 32.6% @0.12h
+  CA-MOACS  knee day-1 61.6% @1.46h  all 58.7% @1.98h
+  CA-MOACS  min  day-1 74.1% @4.33h  all 66.6% @5.53h
+  CA-MOACS  HV 1.188±0.006 rt 36.8s
+  WS-ACS    knee day-1 61.8% @1.16h  all 59.0% @1.61h
+  WS-ACS    min  day-1 71.1% @8.13h  all 63.3% @8.70h
+  WS-ACS    HV 1.113±0.012 rt 34.4s  p=1.8e-04 A12=1.00
+  NSGA-II   knee day-1 55.2% @4.90h  all 50.1% @5.52h
+  NSGA-II   min  day-1 71.1% @8.13h  all 63.3% @8.70h
+  NSGA-II   HV 0.711±0.010 rt 5.2s  p=1.8e-04 A12=1.00
+  MOEA/D    knee day-1 54.6% @5.86h  all 49.0% @6.57h
+  MOEA/D    min  day-1 71.1% @8.13h  all 63.3% @8.70h
+  MOEA/D    HV 0.585±0.019 rt 5.9s  p=1.8e-04 A12=1.00
+N=1000+1000: FCFS day-1 128.5 kg @0.08h, all 260.5 kg @0.08h
+  Greedy-Carbon-ST day-1 73.2% @8.46h  all 65.0% @8.64h
+  Greedy-Carbon-S  day-1 37.1% @0.08h  all 36.8% @0.08h
+  CA-MOACS  knee day-1 59.4% @1.11h  all 58.8% @1.48h
+  CA-MOACS  min  day-1 74.7% @5.32h  all 67.7% @6.06h
+  CA-MOACS  HV 1.197±0.004 rt 54.0s
+  WS-ACS    knee day-1 58.6% @0.92h  all 58.9% @1.15h
+  WS-ACS    min  day-1 73.2% @8.46h  all 65.0% @8.64h
+  WS-ACS    HV 1.111±0.004 rt 49.5s  p=1.8e-04 A12=1.00
+  NSGA-II   knee day-1 46.5% @2.51h  all 44.0% @2.66h
+  NSGA-II   min  day-1 73.2% @8.46h  all 65.0% @8.64h
+  NSGA-II   HV 0.753±0.007 rt 9.4s  p=1.8e-04 A12=1.00
+  MOEA/D    knee day-1 40.8% @1.10h  all 40.0% @1.22h
+  MOEA/D    min  day-1 73.2% @8.46h  all 65.0% @8.64h
+  MOEA/D    HV 0.571±0.022 rt 9.1s  p=1.8e-04 A12=1.00
+
+E14 equal wall-clock time (CA-MOACS timed first; others stopped at the same time)
+  N=500 P-ACO+CALS: HV 1.107 vs CA-MOACS 1.166, A12=1.00, p=0.008, evals 1087
+  N=1000 P-ACO+CALS: HV 1.089 vs CA-MOACS 1.144, A12=1.00, p=0.008, evals 1122
+  CA-MOACS-free vs CA-MOACS on 18 instances: CA-MOACS higher on 17, free reaches 98.7% of HV, signed-rank p=1.05e-03; mean evals free 1771 vs 1500
+
+E13C control (day-1 jobs only, same sample and 72-h horizon as E13; 10 runs)
+  N=200: FCFS 23.8 kg; CA-MOACS knee 61.3% @1.51h, min 73.1% @6.66h; GST 67.4% @8.91h
+  N=500: FCFS 65.4 kg; CA-MOACS knee 64.4% @1.80h, min 76.0% @6.61h; GST 72.0% @8.20h
+  N=1000: FCFS 128.5 kg; CA-MOACS knee 64.3% @1.51h, min 76.4% @7.27h; GST 74.0% @8.45h

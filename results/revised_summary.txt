@@ -1,0 +1,142 @@
+
+=== Table 5, N=200 ===
+CA-MOACS       n=20 HV 1.198±0.003 IGD 0.035±0.002 SP 0.034 |PF| 49.9 rt 4.6  
+NSGA-II        n=20 HV 0.899±0.014 IGD 0.178±0.009 SP 0.065 |PF| 49.5 rt 1.0  hv: p=6.8e-08 holm=2.4e-06 A12=1.000 igd: p=6.8e-08 holm=2.4e-06 A12=1.000
+MOEA/D         n=20 HV 0.859±0.023 IGD 0.192±0.015 SP 0.072 |PF| 81.5 rt 2.0  hv: p=6.8e-08 holm=2.4e-06 A12=1.000 igd: p=6.8e-08 holm=2.4e-06 A12=1.000
+WS-ACS         n=10 HV 1.126±0.003 IGD 0.091±0.001 SP 0.091 |PF| 49.6 rt 4.8  hv: p=1.2e-05 holm=2.2e-04 A12=1.000 igd: p=1.2e-05 holm=2.2e-04 A12=1.000
+CA-MOACS-MP    n=20 HV 1.179±0.005 IGD 0.046±0.002 SP 0.026 |PF| 50.0 rt 5.6  hv: p=6.8e-08 holm=2.4e-06 A12=1.000 igd: p=7.9e-08 holm=2.4e-06 A12=0.998
+CA-MOACS-noLS  n=10 HV 1.197±0.003 IGD 0.036±0.002 SP 0.032 |PF| 49.9 rt 5.5  hv: p=7.1e-01 holm=7.1e-01 A12=0.545 igd: p=8.2e-02 holm=1.6e-01 A12=0.700
+CA-MOACS-S     n=10 HV 0.580±0.002 IGD 0.389±0.002 SP 0.010 |PF| 48.6 rt 4.7  hv: p=1.2e-05 holm=2.2e-04 A12=1.000 igd: p=1.2e-05 holm=2.2e-04 A12=1.000
+
+=== Table 5, N=500 ===
+CA-MOACS       n=20 HV 1.198±0.003 IGD 0.039±0.002 SP 0.034 |PF| 49.8 rt 16.8  
+NSGA-II        n=20 HV 0.848±0.011 IGD 0.197±0.008 SP 0.026 |PF| 48.3 rt 2.3  hv: p=6.8e-08 holm=2.4e-06 A12=1.000 igd: p=6.8e-08 holm=2.4e-06 A12=1.000
+MOEA/D         n=20 HV 0.773±0.017 IGD 0.216±0.012 SP 0.051 |PF| 71.1 rt 3.1  hv: p=6.8e-08 holm=2.4e-06 A12=1.000 igd: p=6.8e-08 holm=2.4e-06 A12=1.000
+WS-ACS         n=10 HV 1.095±0.006 IGD 0.082±0.003 SP 0.060 |PF| 49.3 rt 15.3  hv: p=1.2e-05 holm=2.2e-04 A12=1.000 igd: p=1.2e-05 holm=2.2e-04 A12=1.000
+CA-MOACS-MP    n=20 HV 1.182±0.005 IGD 0.047±0.002 SP 0.026 |PF| 49.1 rt 15.6  hv: p=6.8e-08 holm=2.4e-06 A12=1.000 igd: p=6.8e-08 holm=2.4e-06 A12=1.000
+CA-MOACS-noLS  n=10 HV 1.193±0.003 IGD 0.042±0.002 SP 0.033 |PF| 49.0 rt 18.6  hv: p=5.5e-04 holm=2.2e-03 A12=0.895 igd: p=2.0e-04 holm=1.0e-03 A12=0.925
+CA-MOACS-S     n=10 HV 0.503±0.002 IGD 0.412±0.002 SP 0.009 |PF| 47.1 rt 16.9  hv: p=1.2e-05 holm=2.2e-04 A12=1.000 igd: p=1.2e-05 holm=2.2e-04 A12=1.000
+
+=== Table 5, N=1000 ===
+CA-MOACS       n=20 HV 1.172±0.002 IGD 0.039±0.003 SP 0.035 |PF| 49.8 rt 29.2  
+NSGA-II        n=20 HV 0.799±0.009 IGD 0.219±0.007 SP 0.084 |PF| 49.6 rt 4.5  hv: p=6.8e-08 holm=2.4e-06 A12=1.000 igd: p=6.8e-08 holm=2.4e-06 A12=1.000
+MOEA/D         n=20 HV 0.652±0.012 IGD 0.267±0.011 SP 0.092 |PF| 66.7 rt 4.8  hv: p=6.8e-08 holm=2.4e-06 A12=1.000 igd: p=6.8e-08 holm=2.4e-06 A12=1.000
+WS-ACS         n=10 HV 1.067±0.005 IGD 0.100±0.001 SP 0.105 |PF| 49.6 rt 29.3  hv: p=1.2e-05 holm=2.2e-04 A12=1.000 igd: p=1.2e-05 holm=2.2e-04 A12=1.000
+CA-MOACS-MP    n=20 HV 1.153±0.004 IGD 0.053±0.003 SP 0.057 |PF| 49.2 rt 32.7  hv: p=6.8e-08 holm=2.4e-06 A12=1.000 igd: p=6.8e-08 holm=2.4e-06 A12=1.000
+CA-MOACS-noLS  n=10 HV 1.167±0.002 IGD 0.042±0.002 SP 0.034 |PF| 49.4 rt 28.6  hv: p=4.7e-05 holm=2.8e-04 A12=0.965 igd: p=1.0e-03 holm=3.1e-03 A12=0.875
+CA-MOACS-S     n=10 HV 0.508±0.001 IGD 0.387±0.002 SP 0.014 |PF| 48.2 rt 26.8  hv: p=1.2e-05 holm=2.2e-04 A12=1.000 igd: p=1.2e-05 holm=2.2e-04 A12=1.000
+
+=== Table 6, N=200 (FCFS 22.5 kg, 4.50 USD, 0.08 h) ===
+Greedy-Carbon-S        15.1 kg (-32.9%) 3.39 USD (-24.7%) 0.08 h
+Greedy-Carbon-ST       5.5 kg (-75.7%) 1.63 USD (-63.9%) 8.72 h
+CA-MOACS knee          8.1 kg (-64.2%) 1.56 USD (-65.3%) 1.56 h
+CA-MOACS mincarb       5.0 kg (-77.7%) 1.55 USD (-65.7%) 7.20 h
+NSGA-II knee           10.8 kg (-52.1%) 2.24 USD (-50.2%) 3.46 h
+NSGA-II mincarb        5.5 kg (-75.7%) 1.63 USD (-63.9%) 8.72 h
+MOEA/D knee            10.8 kg (-51.9%) 2.15 USD (-52.3%) 3.22 h
+MOEA/D mincarb         5.5 kg (-75.7%) 1.63 USD (-63.9%) 8.72 h
+WS-ACS knee            8.0 kg (-64.4%) 1.50 USD (-66.7%) 1.60 h
+WS-ACS mincarb         5.5 kg (-75.7%) 1.63 USD (-63.9%) 8.72 h
+CA-MOACS-MP knee       8.8 kg (-60.9%) 1.57 USD (-65.2%) 1.64 h
+CA-MOACS-MP mincarb    5.2 kg (-76.9%) 1.56 USD (-65.4%) 7.83 h
+CA-MOACS-noLS knee     7.9 kg (-64.9%) 1.57 USD (-65.2%) 1.57 h
+CA-MOACS-noLS mincarb  5.0 kg (-77.6%) 1.58 USD (-64.9%) 7.16 h
+CA-MOACS-S knee        16.3 kg (-27.5%) 3.11 USD (-30.9%) 0.07 h
+CA-MOACS-S mincarb     14.5 kg (-35.5%) 3.27 USD (-27.3%) 0.08 h
+
+=== Table 6, N=500 (FCFS 59.0 kg, 11.61 USD, 0.10 h) ===
+Greedy-Carbon-S        38.7 kg (-34.4%) 8.41 USD (-27.6%) 0.10 h
+Greedy-Carbon-ST       17.3 kg (-70.6%) 4.27 USD (-63.3%) 8.61 h
+CA-MOACS knee          20.5 kg (-65.2%) 4.45 USD (-61.7%) 1.79 h
+CA-MOACS mincarb       14.7 kg (-75.0%) 4.05 USD (-65.1%) 5.50 h
+NSGA-II knee           26.2 kg (-55.6%) 5.18 USD (-55.4%) 5.00 h
+NSGA-II mincarb        17.3 kg (-70.6%) 4.27 USD (-63.3%) 8.61 h
+MOEA/D knee            29.7 kg (-49.6%) 6.10 USD (-47.5%) 3.09 h
+MOEA/D mincarb         17.3 kg (-70.6%) 4.27 USD (-63.3%) 8.61 h
+WS-ACS knee            20.2 kg (-65.7%) 4.01 USD (-65.4%) 2.08 h
+WS-ACS mincarb         17.3 kg (-70.6%) 4.27 USD (-63.3%) 8.61 h
+CA-MOACS-MP knee       19.8 kg (-66.5%) 4.39 USD (-62.2%) 2.13 h
+CA-MOACS-MP mincarb    14.9 kg (-74.8%) 4.27 USD (-63.2%) 4.71 h
+CA-MOACS-noLS knee     19.4 kg (-67.0%) 4.44 USD (-61.8%) 2.09 h
+CA-MOACS-noLS mincarb  14.7 kg (-75.0%) 4.26 USD (-63.4%) 4.96 h
+CA-MOACS-S knee        39.8 kg (-32.5%) 7.79 USD (-32.9%) 0.10 h
+CA-MOACS-S mincarb     38.5 kg (-34.8%) 8.51 USD (-26.7%) 0.10 h
+
+=== Table 6, N=1000 (FCFS 112.1 kg, 23.02 USD, 0.08 h) ===
+Greedy-Carbon-S        72.2 kg (-35.6%) 17.42 USD (-24.3%) 0.08 h
+Greedy-Carbon-ST       30.5 kg (-72.8%) 8.03 USD (-65.1%) 8.65 h
+CA-MOACS knee          43.8 kg (-60.9%) 8.60 USD (-62.6%) 1.53 h
+CA-MOACS mincarb       27.0 kg (-75.9%) 7.87 USD (-65.8%) 6.79 h
+NSGA-II knee           58.3 kg (-48.0%) 12.65 USD (-45.1%) 3.39 h
+NSGA-II mincarb        30.5 kg (-72.8%) 8.03 USD (-65.1%) 8.65 h
+MOEA/D knee            66.3 kg (-40.9%) 14.48 USD (-37.1%) 2.37 h
+MOEA/D mincarb         30.5 kg (-72.8%) 8.03 USD (-65.1%) 8.65 h
+WS-ACS knee            42.4 kg (-62.2%) 8.53 USD (-63.0%) 1.74 h
+WS-ACS mincarb         30.5 kg (-72.8%) 8.03 USD (-65.1%) 8.65 h
+CA-MOACS-MP knee       42.2 kg (-62.4%) 8.76 USD (-61.9%) 1.67 h
+CA-MOACS-MP mincarb    28.6 kg (-74.5%) 7.98 USD (-65.4%) 7.41 h
+CA-MOACS-noLS knee     41.8 kg (-62.7%) 8.67 USD (-62.3%) 1.82 h
+CA-MOACS-noLS mincarb  27.2 kg (-75.7%) 7.98 USD (-65.3%) 6.73 h
+CA-MOACS-S knee        79.6 kg (-28.9%) 14.86 USD (-35.5%) 0.08 h
+CA-MOACS-S mincarb     72.0 kg (-35.7%) 17.37 USD (-24.5%) 0.08 h
+
+=== Table 7, N=200 (budget0 = FCFS delay 0.075 h) ===
+CA-MOACS       <=fcfs: 20.0 (n=20)  <=0.25: 12.8 (n=20)  <=0.5: 10.2 (n=20)  <=1.0: 9.2 (n=20)  <=2.0: 7.6 (n=20)
+NSGA-II        <=fcfs: 22.5 (n=20)  <=0.25: 16.1 (n=20)  <=0.5: 14.7 (n=20)  <=1.0: 14.4 (n=20)  <=2.0: 13.0 (n=20)
+MOEA/D         <=fcfs: 22.5 (n=20)  <=0.25: 15.1 (n=20)  <=0.5: 15.1 (n=20)  <=1.0: 14.6 (n=20)  <=2.0: 13.1 (n=20)
+WS-ACS         <=fcfs: 22.5 (n=10)  <=0.25: 11.9 (n=10)  <=0.5: 10.5 (n=10)  <=1.0: 9.8 (n=10)  <=2.0: 7.4 (n=10)
+CA-MOACS-MP    <=fcfs: 22.0 (n=20)  <=0.25: 12.5 (n=20)  <=0.5: 10.8 (n=20)  <=1.0: 9.1 (n=20)  <=2.0: 8.4 (n=20)
+CA-MOACS-noLS  <=fcfs: 19.5 (n=10)  <=0.25: 14.3 (n=10)  <=0.5: 10.2 (n=10)  <=1.0: 8.9 (n=10)  <=2.0: 7.6 (n=10)
+CA-MOACS-S     <=fcfs: 15.1 (n=10)  <=0.25: 14.5 (n=10)  <=0.5: 14.5 (n=10)  <=1.0: 14.5 (n=10)  <=2.0: 14.5 (n=10)
+
+=== Table 7, N=500 (budget0 = FCFS delay 0.102 h) ===
+CA-MOACS       <=fcfs: 42.4 (n=20)  <=0.25: 32.5 (n=20)  <=0.5: 28.3 (n=20)  <=1.0: 26.5 (n=20)  <=2.0: 20.9 (n=20)
+NSGA-II        <=fcfs: 38.7 (n=20)  <=0.25: 38.6 (n=20)  <=0.5: 38.1 (n=20)  <=1.0: 36.6 (n=20)  <=2.0: 33.1 (n=20)
+MOEA/D         <=fcfs: 38.7 (n=20)  <=0.25: 38.6 (n=20)  <=0.5: 38.5 (n=20)  <=1.0: 37.5 (n=20)  <=2.0: 33.2 (n=20)
+WS-ACS         <=fcfs: 38.7 (n=10)  <=0.25: 31.7 (n=10)  <=0.5: 28.6 (n=10)  <=1.0: 26.7 (n=10)  <=2.0: 20.7 (n=10)
+CA-MOACS-MP    <=fcfs: 38.7 (n=20)  <=0.25: 32.6 (n=20)  <=0.5: 29.1 (n=20)  <=1.0: 25.4 (n=20)  <=2.0: 21.6 (n=20)
+CA-MOACS-noLS  <=fcfs: 39.9 (n=10)  <=0.25: 34.6 (n=10)  <=0.5: 28.3 (n=10)  <=1.0: 26.7 (n=10)  <=2.0: 23.7 (n=10)
+CA-MOACS-S     <=fcfs: 38.5 (n=10)  <=0.25: 38.5 (n=10)  <=0.5: 38.5 (n=10)  <=1.0: 38.5 (n=10)  <=2.0: 38.5 (n=10)
+
+=== Table 7, N=1000 (budget0 = FCFS delay 0.080 h) ===
+CA-MOACS       <=fcfs: 91.0 (n=20)  <=0.25: 61.8 (n=20)  <=0.5: 53.9 (n=20)  <=1.0: 50.0 (n=20)  <=2.0: 38.9 (n=20)
+NSGA-II        <=fcfs: 112.1 (n=20)  <=0.25: 72.1 (n=20)  <=0.5: 71.8 (n=20)  <=1.0: 70.5 (n=20)  <=2.0: 65.6 (n=20)
+MOEA/D         <=fcfs: 112.1 (n=20)  <=0.25: 72.2 (n=20)  <=0.5: 72.2 (n=20)  <=1.0: 70.3 (n=20)  <=2.0: 67.1 (n=20)
+WS-ACS         <=fcfs: 112.1 (n=10)  <=0.25: 61.0 (n=10)  <=0.5: 51.4 (n=10)  <=1.0: 51.3 (n=10)  <=2.0: 41.1 (n=10)
+CA-MOACS-MP    <=fcfs: 112.1 (n=20)  <=0.25: 61.9 (n=20)  <=0.5: 56.3 (n=20)  <=1.0: 48.7 (n=20)  <=2.0: 41.9 (n=20)
+CA-MOACS-noLS  <=fcfs: 88.5 (n=10)  <=0.25: 67.9 (n=10)  <=0.5: 53.9 (n=10)  <=1.0: 52.0 (n=10)  <=2.0: 41.3 (n=10)
+CA-MOACS-S     <=fcfs: 72.4 (n=10)  <=0.25: 72.0 (n=10)  <=0.5: 72.0 (n=10)  <=1.0: 72.0 (n=10)  <=2.0: 72.0 (n=10)
+
+=== E2 / E3 ===
+E2 0.0: knee -64.3% @ 1.58 h, min -75.2% @ 6.50 h, GST -70.9%, fc_gap 0.0%
+E2 0.1: knee -66.7% @ 1.75 h, min -75.0% @ 5.66 h, GST -70.6%, fc_gap 2.3%
+E2 0.2: knee -66.9% @ 2.01 h, min -74.7% @ 5.71 h, GST -70.8%, fc_gap 5.8%
+E2 0.3: knee -64.4% @ 2.13 h, min -73.6% @ 6.27 h, GST -68.7%, fc_gap 10.1%
+E3 0.35: knee -75.4% @ 1.36 h, min -79.8% @ 4.97 h, GST -79.5%, fc_gap 2.8%
+E3 0.55: knee -66.7% @ 1.75 h, min -75.0% @ 5.66 h, GST -70.6%, fc_gap 2.3%
+E3 0.75: knee -54.6% @ 2.73 h, min -63.6% @ 6.24 h, GST -60.8%, fc_gap 1.8%
+
+=== E5 ===
+500 CA-MOACS     n=20 HV 1.198±0.003 rt 16.8 p=None A12=None
+500 NSGA-II      n=20 HV 0.848±0.011 rt 2.3 p=6.795615128173358e-08 A12=1.0
+500 NSGA-II-6x   n=10 HV 0.891±0.011 rt 13.1 p=1.2009441084406213e-05 A12=1.0
+500 MOEA/D       n=20 HV 0.774±0.017 rt 3.1 p=6.795615128173358e-08 A12=1.0
+500 MOEA/D-6x    n=10 HV 0.930±0.013 rt 26.3 p=1.2009441084406213e-05 A12=1.0
+1000 CA-MOACS     n=20 HV 1.172±0.002 rt 29.2 p=None A12=None
+1000 NSGA-II      n=20 HV 0.799±0.009 rt 4.5 p=6.795615128173358e-08 A12=1.0
+1000 NSGA-II-6x   n=10 HV 0.807±0.013 rt 23.1 p=1.2009441084406213e-05 A12=1.0
+1000 MOEA/D       n=20 HV 0.652±0.012 rt 4.8 p=6.795615128173358e-08 A12=1.0
+1000 MOEA/D-6x    n=10 HV 0.787±0.015 rt 37.1 p=1.2009441084406213e-05 A12=1.0
+
+=== E6 ===
+2024-01-15 n={'CA-MOACS': 5, 'NSGA-II': 5, 'MOEA/D': 5} FCFS 66.8 HV {'CA-MOACS': 0.8860179769410085, 'NSGA-II': 0.5318325666625722, 'MOEA/D': 0.4402661254382214} p {'NSGA-II': 0.007936507936507936, 'MOEA/D': 0.007936507936507936} A12 {'NSGA-II': 1.0, 'MOEA/D': 1.0} knee -44.1% @ 3.60 h  min -67.6% @ 6.45 h  GST -61.9% @ 8.45 h
+2024-04-15 n={'CA-MOACS': 20, 'NSGA-II': 20, 'MOEA/D': 20} FCFS 59.0 HV {'CA-MOACS': 1.1620015299190478, 'NSGA-II': 0.7399279024871432, 'MOEA/D': 0.6507951088521866} p {'NSGA-II': 6.795615128173358e-08, 'MOEA/D': 6.795615128173358e-08} A12 {'NSGA-II': 1.0, 'MOEA/D': 1.0} knee -65.2% @ 1.79 h  min -75.0% @ 5.50 h  GST -70.6% @ 8.61 h
+2024-07-15 n={'CA-MOACS': 5, 'NSGA-II': 5, 'MOEA/D': 5} FCFS 63.4 HV {'CA-MOACS': 1.0371643961542678, 'NSGA-II': 0.6654745117594055, 'MOEA/D': 0.5568201669941788} p {'NSGA-II': 0.007936507936507936, 'MOEA/D': 0.007936507936507936} A12 {'NSGA-II': 1.0, 'MOEA/D': 1.0} knee -52.1% @ 2.64 h  min -65.2% @ 6.43 h  GST -61.1% @ 7.86 h
+2024-10-14 n={'CA-MOACS': 5, 'NSGA-II': 5, 'MOEA/D': 5} FCFS 51.8 HV {'CA-MOACS': 0.9521606687930386, 'NSGA-II': 0.5924318811634969, 'MOEA/D': 0.4722478705292897} p {'NSGA-II': 0.007936507936507936, 'MOEA/D': 0.007936507936507936} A12 {'NSGA-II': 1.0, 'MOEA/D': 1.0} knee -41.8% @ 2.43 h  min -59.3% @ 6.25 h  GST -57.8% @ 7.73 h
+
+=== Table 11 ===
+200|None: MILP 4.786 st=0 t=6s gap2bound=0.00%  CA mean 5.225 best 5.156  gap 9.2% / 7.7%  GST gap 17.9%
+200|1.0: MILP 6.778 st=1 t=300s gap2bound=2.53%  CA mean 9.261 best 8.679  gap 36.6% / 28.0%  
+500|None: MILP 12.807 st=0 t=107s gap2bound=0.01%  CA mean 13.887 best 13.759  gap 8.4% / 7.4%  GST gap 28.3%
+500|1.0: MILP 15.811 st=1 t=300s gap2bound=1.53%  CA mean 26.261 best 24.794  gap 66.1% / 56.8%  
+1000|None: MILP 25.407 st=0 t=135s gap2bound=0.00%  CA mean 26.777 best 26.593  gap 5.4% / 4.7%  GST gap 18.6%
